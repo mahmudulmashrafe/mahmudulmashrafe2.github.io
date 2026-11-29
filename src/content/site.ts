@@ -18,7 +18,8 @@ export const site = {
 
   email: {
     address: "mail@mahmudulmashrafe.com",
-    portal: "https://mail.mahmudulmashrafe.com",
+    mailto: "mailto:mail@mahmudulmashrafe.com",
+    gmail: "https://mail.google.com/mail/?view=cm&fs=1&to=mail@mahmudulmashrafe.com",
     displayPlaceholder: "mail@mahmudulmashrafe.com",
     verified: true,
   },
@@ -32,8 +33,8 @@ export const site = {
     linkedin: "https://www.linkedin.com/in/mahmudulmashrafe/",
     github: "https://github.com/mahmudulmashrafe",
     x: "https://x.com/iammashrafe",
-    instagram: "https://www.instagram.com/iammashrafe/",
-    facebook: "https://www.facebook.com/iammashrafe",
+    instagram: "https://www.instagram.com/mahmudulmashrafe/",
+    facebook: "https://www.facebook.com/mahmudulmashrafe",
   },
 
   vcard: "https://card.mahmudulmashrafe.com",

@@ -1,8 +1,9 @@
 "use client";
 
 import { ArrowUp } from "lucide-react";
-import { FaLinkedinIn, FaGithub, FaXTwitter, FaInstagram, FaFacebookF, FaEnvelope } from "react-icons/fa6";
+import { FaLinkedinIn, FaGithub, FaXTwitter, FaInstagram, FaFacebookF } from "react-icons/fa6";
 import { site } from "@/content/site";
+import { EmailButton } from "./EmailButton";
 
 export function SiteFooter() {
   const year = new Date().getFullYear();
@@ -67,15 +68,7 @@ export function SiteFooter() {
             <FaFacebookF className="h-3.5 w-3.5" aria-hidden="true" />
           </a>
 
-          <a
-            href={site.email.portal}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Email (mail.mahmudulmashrafe.com)"
-            className="grid place-items-center h-8 w-8 rounded-full border border-border bg-surface text-muted-foreground hover:text-foreground hover:border-accent hover:bg-surface-sunken transition-all shadow-2xs"
-          >
-            <FaEnvelope className="h-3.5 w-3.5" aria-hidden="true" />
-          </a>
+          <EmailButton variant="footer" />
         </nav>
 
         <div className="flex items-center gap-4">

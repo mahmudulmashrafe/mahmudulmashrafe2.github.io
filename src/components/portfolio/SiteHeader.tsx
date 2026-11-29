@@ -3,10 +3,11 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowUpRight, Github, Linkedin, Mail, Menu, X } from "lucide-react";
+import { ArrowUpRight, Github, Linkedin, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { navItems, site, type NavId } from "@/content/site";
 import { cn } from "@/lib/utils";
+import { EmailButton } from "./EmailButton";
 
 function useActiveSection(enabled: boolean) {
   const [active, setActive] = useState<NavId>("home");
@@ -121,15 +122,7 @@ export function SiteHeader() {
             >
               <Linkedin className="h-4 w-4" />
             </a>
-            <a
-              href={site.email.portal}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Email (mail.mahmudulmashrafe.com)"
-              className="grid place-items-center h-8 w-8 rounded-full text-muted-foreground hover:text-foreground transition-colors"
-            >
-              <Mail className="h-4 w-4" />
-            </a>
+            <EmailButton variant="header" />
 
             <a
               href={site.vcard}
